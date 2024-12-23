@@ -1,1 +1,1 @@
-* [Download zen](https://zen-browser.app/download/)
+[Download zen](https://zen-browser.app/download/)
