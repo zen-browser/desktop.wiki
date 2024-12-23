@@ -5,3 +5,5 @@ For windows and linux, zen used to have the option to download **optimized build
 2. **AVX2 isn't supported everywhere**: There are still many computers that can't run AVX2 instructions, making them to give up on zen before they even tried it
 
 In conclusion, having optimized build is not really worth it, specially if we want to have PGO + LTO, because having them doesn't necessarily mean zen will run faster or smoother, in some cases, it can be the exact opposite.
+
+P.S. all optimized builds will be automatically updated to generic starting from version `1.0.2-b.4`
